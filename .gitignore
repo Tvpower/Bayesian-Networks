@@ -1,0 +1,46 @@
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Unit test / coverage reports
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Logs / local runtime artifacts
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Local env/config files
+.env
+.env.*
